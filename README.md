@@ -6,7 +6,8 @@
 
 ## 🌟 About Me
 - 🎓 Final-year Data Science student from India focused on AI & ML, algorithmic trading, HFT, and institutional equities.
-- 🛠️ Currently exploring production-ready data products with FastAPI and Spring Boot.
+- 🤖 Passionate about translating research into production systems that serve trading desks and data-driven teams.
+- 🛠️ Currently shipping APIs with FastAPI and Spring Boot while experimenting with real-time data infra.
 - 🥋 Fun fact: I am a Black Belt in Judo.
 - 📫 Reach me at **amanmehra6b@gmail.com**.
 
@@ -19,11 +20,11 @@
   <a href="https://www.hackerrank.com/amanmehra6b" target="_blank"><img src="https://img.shields.io/badge/HackerRank-1ba94c?style=for-the-badge&logo=HackerRank&logoColor=white" alt="HackerRank" /></a>
 </p>
 
-## 🧰 Tech Toolbox
+## 🧰 Tech Stack & Languages
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="25%">
+      <td align="center" style="padding: 12px 18px;">
         <h4>Languages</h4>
         <p>
           <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" alt="Python" />
@@ -33,29 +34,31 @@
           <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" alt="JavaScript" />
         </p>
       </td>
-      <td align="center" width="25%">
-        <h4>Frameworks</h4>
+      <td align="center" style="padding: 12px 18px;">
+        <h4>Frameworks & Libraries</h4>
         <p>
-          <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" width="45" alt="Flask" />
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="45" alt="FastAPI" />
           <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" width="45" alt="Spring Boot" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="45" alt="FastAPI" />
+          <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" width="45" alt="Flask" />
           <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="45" alt="PyTorch" />
           <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="45" alt="TensorFlow" />
         </p>
       </td>
-      <td align="center" width="25%">
-        <h4>Data & Tools</h4>
+    </tr>
+    <tr>
+      <td align="center" style="padding: 12px 18px;">
+        <h4>Data & Analytics</h4>
         <p>
+          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" alt="MySQL" />
+          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="45" alt="PostgreSQL" />
+          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="45" alt="MongoDB" />
           <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" width="45" alt="Pandas" />
           <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="45" alt="Scikit-learn" />
           <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="45" alt="Seaborn" />
           <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="45" alt="OpenCV" />
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" alt="MySQL" />
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="45" alt="PostgreSQL" />
-          <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="45" alt="MongoDB" />
         </p>
       </td>
-      <td align="center" width="25%">
+      <td align="center" style="padding: 12px 18px;">
         <h4>DevOps & OS</h4>
         <p>
           <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" alt="Linux" />
