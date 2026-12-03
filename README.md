@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=800&color=4C9AFF&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Aman+Mehra;Final-year+Data+Science+Student;Building+data-driven+experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=800&color=4C9AFF&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Aman+Mehra;Software+Developer+in+Institutional+Equities;Trading+Systems+and+Market+Microstructure" alt="Typing SVG" />
 </div>
 
 ---
 
 ## 🌟 About Me
-- 🎓 Final-year Data Science student from India focused on AI & ML, algorithmic trading, HFT, and institutional equities.
+- 🎓 Software developer in Institutional Equities at IIFL Capital, based in Mumbai. B.Tech in Computer Science and Engineering (Data Science), D. J. Sanghvi College of Engineering.
 - 🤖 Passionate about translating research into production systems that serve trading desks and data-driven teams.
-- 🛠️ Currently shipping APIs with FastAPI and Spring Boot while experimenting with real-time data infra.
+- 🛠️ I build trading infrastructure in Java and Spring Boot and research order book microprice forecasting in C++.
 - 🥋 Fun fact: I am a Black Belt in Judo.
 - 📫 Reach me at **amanmehra6b@gmail.com**.
 
@@ -71,18 +71,6 @@
   </table>
 </div>
 
-## 📈 GitHub Highlights
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=amanmehra-23&theme=algolia&no-bg=true&margin-w=15" alt="GitHub Trophies" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amanmehra-23&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amanmehra-23&theme=tokyonight" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=amanmehra-23&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+## GitHub activity
 
-<p align="center">"Transforming data into delightful experiences, one model at a time."</p>
+[View my contribution calendar on GitHub](https://github.com/amanmehra-23?tab=overview).
