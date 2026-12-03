@@ -1,27 +1,46 @@
+<div align="center">
+
 # Aman Mehra
 
-**Software Developer · Institutional Equities · Mumbai**
+**Trading Systems Engineer · Java & FIX · C++ Market Microstructure Research**
 
-I build exchange simulators and test trading algorithms in Java. My independent C++ research looks at how order book signals can improve short-horizon price forecasts.
+Software Developer, Institutional Equities at IIFL Capital · Mumbai, India
 
-[LinkedIn](https://www.linkedin.com/in/aman-mehra-91aabb226/) · [Email](mailto:amanmehra6b@gmail.com) · [GitHub activity](https://github.com/amanmehra-23#js-contribution-activity-description)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/aman-mehra-91aabb226/)
+[![Email](https://img.shields.io/badge/Email-Contact-334155?style=flat-square)](mailto:amanmehra6b@gmail.com)
+[![GitHub Activity](https://img.shields.io/badge/GitHub-Activity-238636?style=flat-square&logo=github)](https://github.com/amanmehra-23#js-contribution-activity-description)
 
-## What I build
+</div>
 
-**Exchange simulation · Java, Spring Boot, FIX**  
-Built a five-service simulator for cash and equity derivatives, covering FIX connectivity, price-time matching, market data, and frontend order routing. Later added multi-leg orders, closing auction support, and pre-open matching.
+---
 
-**Trading workflow automation · Java, Selenium, 3forge AMI**  
-Built frontend regression tests for TWAP and other trading algorithms, checking both successful and rejected order flows. Developed order-entry and amendment workflows with pre-trade validation.
+## ⚙️ What I build
 
-**Market microstructure research · C++20, Python**  
-Building a microprice forecasting engine that models bid–ask spread and order book imbalance. My current research tests when pooling observations across order book states helps estimate forecasts for states with limited data.
+| Area | Engineering work |
+| :--- | :--- |
+| **Exchange simulation** | Built a five-service simulator for cash and equity derivatives: FIX gateway, price-time matching, market data, UI feeder, and order routing. Later added multi-leg orders, pre-open matching, and closing auction support. |
+| **Trading workflows** | Built frontend regression tests for successful and rejected TWAP order flows, and developed order-entry and amendment workflows with pre-trade validation. |
+| **Market microstructure** | Building a C++20 research engine to study how bid–ask spread and order book imbalance predict short-horizon price moves. |
 
-## Explore my work
+**Core stack** · `Java` · `C++20` · `Python` · `Spring Boot` · `QuickFIX/J` · `Chronicle Queue / Map` · `PostgreSQL`
 
-- [Algorithmic Trading Data Engineering](https://github.com/amanmehra-23/AlgorithmicTrading_DataEngineeringProject) · Public project in trading data engineering.
-- **Selective Pooling for Microprice Forecasts in Sparse Order-Book States** · Extended abstract accepted for presentation at IRCABF 2027.
+↗ [Explore my public algorithmic trading data engineering project](https://github.com/amanmehra-23/AlgorithmicTrading_DataEngineeringProject)
 
-## Background
+## 📚 Papers & research
 
-Software developer at **IIFL Capital** · B.Tech in Computer Science and Engineering (Data Science), **D. J. Sanghvi College of Engineering** · **IEEE ACE 2024** finance track winner · Judo black belt
+| Paper | Topic | Venue or status |
+| :--- | :--- | :--- |
+| **Microservice-based Framework for Automated Testing of FIX Protocol** | Trading systems testing | ICATES 2025 |
+| **Multi-Modal System for Translating Indian Sign Language and Facial Expressions into Text** | Multimodal machine learning | ICCDS 2025 |
+| **Selective Pooling for Microprice Forecasts in Sparse Order-Book States** | Market microstructure | Extended abstract accepted for presentation at IRCABF 2027 |
+| **Meta-Learning Hyperparameters for Few-Shot Tabular Tasks: A HyperNetwork-Guided Adaptive MAML Framework** | Meta-learning | Manuscript |
+| **[Optimizing EV Charging Station Placement Using Genetic Algorithms and Particle Swarm Optimization](https://ssrn.com/abstract=5203965)** | Spatial optimization | SSRN preprint, 2025 |
+
+---
+
+<div align="center">
+
+**B.Tech CSE (Data Science) · Honours in Computational Finance**  
+D. J. Sanghvi College of Engineering · IEEE ACE 2024 Finance Track Winner · Judo Black Belt
+
+</div>
